@@ -155,7 +155,7 @@ const SITE = {
     deadline: {
       label: "Deadline",
       text:  " application window",
-      date:  "13 December 2026",
+      date:  "3 June 2027",
       link:  ""
     }
   },
